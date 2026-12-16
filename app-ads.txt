@@ -1,2 +1,2 @@
 # app-ads.txt for InkLog (Hartmann Studios)
-# AdMob publisher line is added here once the AdMob account is created.
+google.com, pub-8382831211800454, DIRECT, f08c47fec0942fa0
